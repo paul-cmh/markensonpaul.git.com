@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio de Markenson PAUL</title>
+  <style>
+    /* === Styles généraux === */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff; /* blanc dominant */
+      color: #4B0082; /* mauve */
+    }
+    a {
+      text-decoration: none;
+      color: #4B0082;
+    }
+    button {
+      background-color: #4B0082;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: #6A0DAD;
+    }
+
+    /* === Entête === */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #E6E6FA; /* léger mauve */
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav a {
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    /* === Introduction === */
+    .intro {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding: 50px;
+      background-color: #F8F8FF; /* fond clair */
+    }
+    .intro img {
+      border-radius: 50%;
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+    }
+    .intro-text {
+      max-width: 600px;
+    }
+
+    /* === Sections === */
+    section {
+      padding: 50px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    /* === Projets === */
+    .projects {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .project-card {
+      border: 1px solid #4B0082;
+      padding: 20px;
+      margin: 10px;
+      width: 250px;
+      border-radius: 10px;
+      background-color: #ffffff;
+    }
+    .project-card button {
+      margin-top: 15px;
+    }
+
+    /* === Compétences === */
+    .skills {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+    .skill-box {
+      width: 250px;
+      margin: 20px;
+    }
+    .skill-name {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    .skill-bar {
+      width: 100%;
+      background-color: #E6E6FA;
+      border-radius: 5px;
+      overflow: hidden;
+      margin-bottom: 15px;
+    }
+    .skill-fill {
+      height: 20px;
+      background-color: #4B0082;
+    }
+
+    /* === Formulaire contact === */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #4B0082;
+      border-radius: 5px;
+    }
+    .contact-form textarea {
+      height: 150px;
+      resize: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Entête -->
+  <header>
+    <h1>Markenson PAUL - Ingénieur Agronome, Pharmacien</h1>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#projects">Projets</a>
+      <a href="#skills">Compétences</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Introduction -->
+  <section class="intro">
+    <div class="intro-text">
+      <h2>Bienvenue sur mon portfolio</h2>
+      <p>Je suis Markenson PAUL, ingénieur Agronome, pharmacien, analyste de données et développeur web en devenir. 
+      Je suis passionné par le web design et je souhaite combiner toutes mes compétences pour exceller dans la gestion de projet et le domaine de la supply chain.</p>
+      <button id="seeProjectsBtn">Voir mes projets</button>
+    </div>
+    <img src="agro.jpg" alt="Photo de Markenson PAUL">
+  </section>
+
+  <!-- À propos -->
+  <section id="about">
+    <h2>À propos</h2>
+    <p>Développeur web débutant avec une forte expérience en agronomie, pharmacie et analyse de données. Je combine ces compétences pour créer des solutions efficaces et esthétiques.</p>
+    <a href="CV_Markenson.pdf" download>
+      <button>Télécharger mon CV</button>
+    </a>
+  </section>
+
+  <!-- Mes projets -->
+  <section id="projects">
+    <h2>Mes projets</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Temps réel</h3>
+        <p>#HTML #CSS</p>
+        <a href="temps_reel.html" target="_blank">
+          <button>Voir</button>
+        </a>
+      </div>
+      <div class="project-card">
+        <h3>Exercice 2</h3>
+        <p>#HTML #CSS</p>
+        <a href="exercice2.html" target="_blank">
+          <button>Voir</button>
+        </a>
+      </div>
+      <div class="project-card">
+        <h3>Exercice 4</h3>
+        <p>#HTML #CSS</p>
+        <a href="exercice4.html" target="_blank">
+          <button>Voir</button>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mes compétences -->
+  <section id="skills">
+    <h2>Mes compétences</h2>
+    <div class="skills">
+      <div class="skill-box">
+        <div class="skill-name">Gestion de projet</div>
+        <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
+        <div class="skill-name">Analyse de données</div>
+        <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div>
+        <div class="skill-name">Empathique</div>
+        <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+      </div>
+      <div class="skill-box">
+        <div class="skill-name">HTML</div>
+        <div class="skill-bar"><div class="skill-fill" style="width: 95%;"></div></div>
+        <div class="skill-name">CSS</div>
+        <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-bar"><div class="skill-fill" style="width: 50%;"></div></div>
+        <div class="skill-name">VS Code</div>
+        <div class="skill-bar"><div class="skill-fill" style="width: 50%;"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulaire de contact -->
+  <section id="contact">
+    <h2>Vous avez un projet en tête ?</h2>
+    <p>N'hésitez pas à me contacter !</p>
+    <form class="contact-form" id="contactForm">
+      <input type="text" placeholder="Nom" id="nom" required>
+      <input type="text" placeholder="Prénom" id="prenom" required>
+      <input type="text" placeholder="Sujet" id="sujet" required>
+      <textarea placeholder="Votre message" id="message" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- === JavaScript === -->
+  <script>
+    // Faire défiler vers la section Projets
+    document.getElementById('seeProjectsBtn').addEventListener('click', function() {
+      document.getElementById('projects').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Validation du formulaire
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nom = document.getElementById('nom').value.trim();
+      const prenom = document.getElementById('prenom').value.trim();
+      const sujet = document.getElementById('sujet').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!nom || !prenom || !sujet || !message) {
+        alert("Veuillez remplir tous les champs avant d'envoyer !");
+      } else {
+        alert("Merci ! Votre message a été envoyé (simulation).");
+        this.reset();
+      }
+    });
+  </script>
+
+</body>
+</html>
